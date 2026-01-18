@@ -1,6 +1,6 @@
 # 🤖 Agentic Invoice Processor
 
-A beautiful, demo-ready invoice processing system built with **Streamlit** and **LangGraph** that uses AI agents to extract structured data from invoice images.
+A demo-ready real world invoice processing system built with **Streamlit** and **LangGraph** that uses AI agents to extract structured data from invoice images.
 
 ## ✨ Features
 
@@ -10,13 +10,13 @@ A beautiful, demo-ready invoice processing system built with **Streamlit** and *
 - **✅ Validation**: Automatic validation of extracted invoice data
 - **💾 SQLite Database**: Persistent storage of processed invoices
 - **📊 Analytics Dashboard**: Visual insights into processed invoices
-- **🎨 Beautiful UI**: Modern Streamlit interface with real-time processing feedback
+- **🎨 UI**: Modern Streamlit interface with real-time processing feedback
 
 ## 🚀 Quick Start
 
 ### Prerequisites
 
-- Python 3.8+
+- Python 3.10+
 - OpenAI API key
 
 ### Installation
@@ -120,7 +120,6 @@ invoice_generator/
 You can change the AI model in the Streamlit sidebar:
 - `gpt-4o-mini` (default, fast and cost-effective)
 - `gpt-4o` (more accurate, slower)
-- `gpt-3.5-turbo` (fastest, less accurate)
 
 ### Database
 
@@ -213,5 +212,10 @@ The agent extracts structured data like:
 - [ ] Webhook notifications
 - [ ] Cloud storage integration
 
+## End Note
 
-**Built with ❤️ using Streamlit, LangGraph, and OpenAI**
+If you need help adapting Agentic Invoice Processor for your use case, open an issue or submit a pull request with details about your environment and goals.
+
+---
+
+Thank you for using Agentic Invoice Processor. 
